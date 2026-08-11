@@ -1,0 +1,20 @@
+.panel {
+  border-bottom: 1px solid #f0c6c2;
+  background: #fdf2f0;
+  color: #b42318;
+  padding: 8px 14px;
+  font-size: 12px;
+  line-height: 1.4;
+  max-height: 120px;
+  overflow: auto;
+}
+
+.heading {
+  display: block;
+  margin-bottom: 2px;
+}
+
+.panel ul {
+  margin: 0;
+  padding-left: 18px;
+}

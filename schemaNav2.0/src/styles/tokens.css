@@ -1,0 +1,70 @@
+:root {
+  --bg: #f4f6f8;
+  --bg-elevated: #ffffff;
+  --bg-chrome: #e8eef3;
+  --text: #14212b;
+  --text-secondary: #5a6b78;
+  --stroke: #c9d4dd;
+  --accent: #0b6e6e;
+  --accent-hover: #095858;
+  --accent-soft: #d8f0ef;
+  --danger: #b42318;
+  --warn: #b54708;
+  --ok: #027a48;
+  --tab-active: #ffffff;
+  --editor-bg: #ffffff;
+  --shadow-none: none;
+  --font-ui: "Segoe UI", "IBM Plex Sans", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", "Cascadia Code", Consolas, monospace;
+  /* Deliberately unlike --font-ui, for headings and signature bits. */
+  --font-display: "Trebuchet MS", "Segoe UI Variable Display", "Gill Sans",
+    "Futura", Verdana, sans-serif;
+  color-scheme: light;
+}
+
+:root[data-theme='dark'] {
+  --bg: #0f1418;
+  --bg-elevated: #171e24;
+  --bg-chrome: #12181e;
+  --text: #e7eef3;
+  --text-secondary: #9aadb8;
+  --stroke: #2a3640;
+  --accent: #3db8b0;
+  --accent-hover: #56ccc4;
+  --accent-soft: #163532;
+  --danger: #f97066;
+  --warn: #fdb022;
+  --ok: #32d583;
+  --tab-active: #1c252d;
+  --editor-bg: #0f1418;
+  color-scheme: dark;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  font-family: var(--font-ui);
+  background: var(--bg);
+  color: var(--text);
+  overflow: hidden;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}

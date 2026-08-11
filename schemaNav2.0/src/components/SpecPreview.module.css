@@ -1,0 +1,84 @@
+.preview {
+  height: 100%;
+  overflow: auto;
+  background: #ffffff;
+  color-scheme: light;
+}
+
+.preview :global(.swagger-ui) {
+  font-family: var(--font-ui);
+}
+
+.preview :global(.swagger-ui .info) {
+  margin: 24px 0 16px;
+}
+
+.preview :global(.swagger-ui .info .title),
+.preview :global(.swagger-ui .opblock-tag) {
+  font-family: var(--font-ui);
+}
+
+.preview :global(.swagger-ui .scheme-container) {
+  box-shadow: none;
+  border-bottom: 1px solid #e4eaef;
+  background: #ffffff;
+}
+
+/* View-only: hide Try it out / Execute / Cancel / Authorize */
+.preview :global(.swagger-ui .try-out),
+.preview :global(.swagger-ui .btn.execute),
+.preview :global(.swagger-ui .btn.cancel),
+.preview :global(.swagger-ui .auth-wrapper),
+.preview :global(.swagger-ui .authorization__btn),
+.preview :global(.swagger-ui .execute-wrapper) {
+  display: none !important;
+}
+
+.preview :global(.sn-op-summary) {
+  position: relative;
+  display: block;
+  width: 100%;
+}
+
+/* Sits just left of Swagger UI's expand chevron at the end of the row. */
+.preview :global(.sn-jump-op-btn) {
+  position: absolute;
+  top: 50%;
+  right: 34px;
+  transform: translateY(-50%);
+  z-index: 3;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  padding: 0;
+  border: 1px solid #c9d4dd;
+  border-radius: 6px;
+  background: #ffffff;
+  color: #3b4d5a;
+  cursor: pointer;
+  box-shadow: none;
+  transition:
+    color 120ms ease,
+    border-color 120ms ease,
+    background 120ms ease;
+}
+
+.preview :global(.sn-jump-op-btn:hover) {
+  border-color: #0b6e6e;
+  background: #d8f0ef;
+  color: #0b6e6e;
+}
+
+.preview :global(.sn-jump-op-btn:focus-visible) {
+  outline: 2px solid #0b6e6e;
+  outline-offset: 2px;
+}
+
+.empty {
+  padding: 24px;
+  background: #ffffff;
+  color: #5a6b78;
+  font-size: 14px;
+}

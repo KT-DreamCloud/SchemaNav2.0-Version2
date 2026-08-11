@@ -1,0 +1,124 @@
+.strip {
+  display: flex;
+  align-items: stretch;
+  gap: 0;
+  background: var(--bg-chrome);
+  border-bottom: 1px solid var(--stroke);
+  min-height: 36px;
+}
+
+.tabs {
+  display: flex;
+  overflow-x: auto;
+  flex: 1;
+  min-width: 0;
+}
+
+.tab {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 10px 8px 12px;
+  border-right: 1px solid var(--stroke);
+  background: transparent;
+  color: var(--text-secondary);
+  max-width: 320px;
+  cursor: pointer;
+  user-select: none;
+}
+
+.tab:hover {
+  color: var(--text);
+  background: color-mix(in srgb, var(--bg-elevated) 70%, transparent);
+}
+
+.active {
+  background: var(--tab-active);
+  color: var(--text);
+  border-bottom: 2px solid var(--accent);
+  margin-bottom: -1px;
+}
+
+.label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  overflow: hidden;
+  white-space: nowrap;
+  font-size: 13px;
+  min-width: 0;
+}
+
+.msName {
+  font-weight: 600;
+  color: inherit;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.kindTag {
+  flex-shrink: 0;
+  padding: 1px 6px;
+  border-radius: 4px;
+  border: 1px solid var(--accent);
+  color: var(--accent);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  line-height: 1.5;
+}
+
+.msVersion {
+  flex-shrink: 0;
+  padding: 1px 6px;
+  border-radius: 999px;
+  background: #5b6570;
+  color: #ffffff;
+  font-size: 10px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+:root[data-theme='dark'] .msVersion {
+  background: #7b8794;
+}
+
+.rename {
+  width: 180px;
+  border: 1px solid var(--accent);
+  background: var(--bg-elevated);
+  color: var(--text);
+  border-radius: 4px;
+  padding: 2px 6px;
+  font-size: 13px;
+}
+
+.close {
+  border: none;
+  background: transparent;
+  color: inherit;
+  font-size: 16px;
+  line-height: 1;
+  padding: 0 2px;
+  opacity: 0.65;
+}
+
+.close:hover {
+  opacity: 1;
+  color: var(--danger);
+}
+
+.add {
+  border: none;
+  border-left: 1px solid var(--stroke);
+  background: transparent;
+  color: var(--text);
+  padding: 0 14px;
+  font-size: 18px;
+}
+
+.add:hover {
+  background: var(--accent-soft);
+  color: var(--accent);
+}
